@@ -22,6 +22,8 @@ Mr. Makinson has described his relationship to the paradox as "complicated." In 
 
 He is the author of *Bridges from Classical to Nonmonotonic Logic* (King's College Publications, 2005) and co-author of *Input/Output Logic* (2000), a formal framework for reasoning about norms that has been cited in contexts ranging from artificial intelligence to European Union regulatory compliance. He did not anticipate the EU application and has declined to comment on it.
 
+In November 2026 he wrote to [Eric the Red](/wiki/people/eric-the-red/) to point out that the claim that no true Viking is afraid of immigrants could not be refuted by any observation, a difficulty he noted is usually illustrated with a Scotsman. Eric replied that he had known two Scots and that neither was afraid of anyone. Mr. Makinson has not yet found the flaw in the reply, which he does not believe to be sound.
+
 Mr. Makinson resides in London.
 
 ### Selected Columns

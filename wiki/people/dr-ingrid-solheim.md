@@ -16,6 +16,8 @@ She holds a Ph.D. in human geography from the University of British Columbia and
 
 Dr. Solheim has testified before the Washington State Legislature on three occasions and before the Seattle City Council on eleven occasions, most recently to explain that the presence of a Lenin statue in [Fremont](/wiki/places/fremont-seattle/) does not function as "a communist beacon," a theory she was asked to formally evaluate and debunk at a cost to the city of $14,000 in consulting fees.
 
+In November 2026 she told [Eric the Red](/wiki/people/eric-the-red/), for an essay on immigration, that the data do support one well-documented instance of migration causing lasting harm to communities across Northern Europe. The migrants were Scandinavian. She noted that she had published this.
+
 ---
 
 ## Private Profile
