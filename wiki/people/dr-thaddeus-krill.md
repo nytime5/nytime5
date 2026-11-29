@@ -14,6 +14,8 @@ Dr. Krill, 58, holds a Ph.D. in economics from the University of Chicago, where 
 
 In November 2026 he offered qualified support to [Glenn Torrance](/wiki/people/glenn-torrance/), a Naperville, Ill., software developer who had stockpiled more than 11,000 tablets of erectile dysfunction medication as a currency for use after a Black Sky event. Dr. Krill agreed that the medication met every requirement of commodity money and carried an unusual premium for discretion, but warned that counterfeits would flood the market and that the settlement period was roughly one hour.
 
+Later that month, asked to value [Evan Mapes](/wiki/people/evan-mapes/), a Bozeman man who expected his standing with women to rise under a superintelligence, Dr. Krill said that he was "long the overlords," a position he could respect, but that he was asking to be paid today on a contract with no settlement date, and that the trade was crowded. "A billion people a week are being agreeable to these systems," he said. "None of them can dress an elk."
+
 He does not himself keep a stockpile, which he has described as a conflict of interest.
 
 ---

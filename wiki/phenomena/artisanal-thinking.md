@@ -20,6 +20,8 @@ Critics, principally hospital administrators and the manufacturers of decision-s
 
 The practice has a precedent in theoretical physics, where working alone at a desk without reference to results one has not obtained oneself was the field's ordinary method until about 1930. [Dr. Rolf Ekelund](/wiki/people/dr-rolf-ekelund/), a professor at the California Institute of Technology, has observed the practice's constraints in full since 2019 and has concluded that every problem in physics that satisfies them has already been solved. He is the movement's elegist, as Dr. Lindqvist is its exponent.
 
+Outside [Bozeman, Montana](/wiki/places/bozeman-montana/), seven neighbors known locally as the armed artisanal survivalists apply the practice to staying alive. They cast their own bullets, tan their own hides and decline the ballistic calculator. One of them, [Lyle Stensrud](/wiki/people/lyle-stensrud/), reasoned for nine days in October 2026 on whether a superintelligence would prefer a practitioner of the opposite method, [vibe thinking](/wiki/phenomena/vibe-thinking/), and concluded that it would.
+
 ---
 
 ## Private Profile

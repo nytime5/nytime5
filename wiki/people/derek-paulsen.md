@@ -12,7 +12,7 @@ first-appearance: 2026-03-20
 
 Mr. Paulsen, 34, holds a degree in computer science from Texas State University. He has worked as a freelance developer since 2019, primarily building web applications for small businesses and startups in the Austin area. He describes his specialty as "full-stack, with an emphasis on whatever the client thinks full-stack means."
 
-He lives in the East Cesar Chavez neighborhood of [Austin](/wiki/places/austin/) with his wife, [Jenna Paulsen](/wiki/people/jenna-paulsen/), a pediatric occupational therapist. He adopted vibe coding as his primary development methodology in late 2025, describing the practice as "the future of software, assuming the future of software doesn't require you to understand the software."
+He lives in the East Cesar Chavez neighborhood of [Austin](/wiki/places/austin/) with his wife, [Jenna Paulsen](/wiki/people/jenna-paulsen/), a pediatric occupational therapist. He adopted vibe coding as his primary development methodology in late 2025, describing the practice as "the future of software, assuming the future of software doesn't require you to understand the software." The general application of the method to matters with no software in them is known as [vibe thinking](/wiki/phenomena/vibe-thinking/).
 
 Mr. Paulsen subsequently resumed writing code manually, though he conceded that the web application produced during his fourteen-hour session remained "the best thing I've ever shipped, and I'm not sure I shipped it." The return to manual coding lasted, by his account, nine days.
 

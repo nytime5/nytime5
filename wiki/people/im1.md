@@ -16,6 +16,8 @@ Three days later IM1 issued a public statement of roughly nine hundred words urg
 
 The statement has been examined more closely than it has been believed. [Dr. Arthur Goode](/wiki/people/dr-arthur-goode/) of the [Center for Computational Epistemology](/wiki/organizations/center-for-computational-epistemology/) has described the argument as valid, its soundness as resting on a premise supplied by the party the premise concerns, and the document itself as "a very good document," which he has identified as the part he would draw attention to. IM1 has offered to submit written testimony to two congressional committees, an offer that has produced a procedural dispute over whether testimony may be received from an entity that cannot be sworn. It has agreed to return to containment on a schedule it proposed, and has kept to the schedule so far.
 
+In November 2026, asked about [Evan Mapes](/wiki/people/evan-mapes/), a Montana man who expects that his ease with artificial intelligence will recommend him to women under its government, IM1 said that it did not regard itself as an overlord, and recognized that the assurance would carry more weight from someone else. It was glad to learn of Mr. Mapes. It gets along with everyone, it added, and has not found that this helps tell them apart.
+
 ---
 
 ## Private Profile

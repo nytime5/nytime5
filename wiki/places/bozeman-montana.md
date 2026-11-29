@@ -15,6 +15,8 @@ The city is a regional center for outdoor gear, wood stoves, well drilling and b
 
 Bozeman is home to the [Center for Post-Grid Exchange](/wiki/organizations/center-for-post-grid-exchange/), an institute that models how goods would be priced after a prolonged collapse of the electrical grid, and which chose the city, its founder has said, because a substantial portion of its survey panel already lived within driving distance.
 
+The canyons outside the city are home to a small number of armed artisanal survivalists, neighbors who practice [artisanal thinking](/wiki/phenomena/artisanal-thinking/) and keep a standing table on Tuesdays at a taproom on the north side. The best known, [Lyle Stensrud](/wiki/people/lyle-stensrud/), makes ammunition in batches of 20. The end of the same taproom's bar is customarily occupied by [Evan Mapes](/wiki/people/evan-mapes/), who practices [vibe thinking](/wiki/phenomena/vibe-thinking/) and who selected Montana by that method. Both men are regarded locally as newcomers, Mr. Stensrud because he is from Lewistown.
+
 ---
 
 ## Private Profile

@@ -14,6 +14,8 @@ Dr. Whitfield holds a Ph.D. in behavioral ecology from the University of Melbour
 
 She is a frequent expert witness in animal welfare cases and has testified before the Australian Senate's Environment and Communications Committee on three occasions, each time requesting that the committee "please stop using the word 'throw' in official transcripts when referring to quokka maternal behavior." The committee has not complied.
 
+In November 2026 she classified [Evan Mapes](/wiki/people/evan-mapes/), a Montana man who hopes to benefit from his good relations with a future superintelligence, as a satellite male of the kind found in the ruff (*Calidris pugnax*), with the distinction that his dominant male does not exist yet. "I have not seen a bird do that," she said. She cautioned him, through a reporter, that the quokka gets along with everyone and is confined almost entirely to one island.
+
 Dr. Whitfield lives on Rottnest Island for approximately nine months of the year and in Perth for the remaining three, a ratio she considers "a reasonable compromise with human society."
 
 ---
