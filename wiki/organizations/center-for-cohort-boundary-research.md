@@ -15,6 +15,8 @@ The Center does not assign people to generations. It maintains the Concordance, 
 
 Its principal programs are the Cusp Studies Program, directed since 2008 by [Dr. Pauline Esterhaus](/wiki/people/dr-pauline-esterhaus/), which studies the roughly 28.9 million living Americans born between 1960 and 1966; the Working Group on Retroactive Naming; and the Alpha Endpoint Review, opened in 2015 to determine when Generation Alpha ends, which has held forty-four public comment sessions and has not yet reached a recommendation. The Center's 2025 survey of 3,812 cuspal adults found that 61 percent could name their own generation under at least one framework, 23 percent under two, 11.4 percent named a generation to which they could not belong under any framework, and 4.7 percent could not name one at all. The Center designates the last group "unaffiliated."
 
+The Center also tracks, without assigning anyone to them, the five [waves of lumberjacking](/wiki/phenomena/waves-of-lumberjacking/), the latest of which is the only cohort in its files to have been named prospectively.
+
 The Center publishes the quarterly journal *Cohort Studies Review* and occupies the second floor of a former dairy cooperative office on East Johnson Street, in the Tenney–Lapham neighborhood. It has written to three national polling firms requesting that a cuspal respondent's uncertainty no longer be coded as a refusal. Two have acknowledged receipt.
 
 ---

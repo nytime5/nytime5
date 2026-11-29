@@ -14,6 +14,8 @@ Dr. Esterhaus holds a Ph.D. in sociology from the University of Wisconsin–Madi
 
 She regards 1961 as the most heavily contested birth year in the literature, the only one claimed at once by the Census Bureau's baby boom, by the generation William Strauss and Neil Howe began in 1961 and that is now called Generation X, and by Generation Jones. In November 2026, at the request of *The New York Time5*, she reviewed the circumstances of [Duane Ziebell](/wiki/people/duane-ziebell/) of [Wausau](/wiki/places/wausau/) and described him as "a textbook unaffiliated cuspal." "Nobody born in 1961 was consulted about 1961," she said. Asked about Mr. Ziebell's habit of calling the generations "the intergenerational groups," she said it was "the most accurate term anyone has applied to him."
 
+Later in November 2026 she was [asked about the five waves of lumberjacking](/2026-11-28/fifth-wave-intersectional-lumberjacks-yell-timber/), which the Center [tracks](/wiki/phenomena/waves-of-lumberjacking/). Of 3,406 American loggers it had surveyed that spring, 3,392 could not name a wave that claimed them, and the other 14 were the whole membership of a single student crew in Arcata, Calif. The crew's wave was the first cohort in the Center's files to have been named in advance, by its own members, at a meeting. "We have been asking people to do that since 2004," she said. "I cannot report that it has helped."
+
 Dr. Esterhaus was born in Sheboygan, Wisconsin, in 1972, a year assigned to Generation X by every framework the Center tracks, a fact she mentions when asked and regards as a disqualifying privilege.
 
 ---

@@ -20,6 +20,8 @@ Dr. Kolbeck regards self-directed speech as the one standing exception to the ce
 
 In November 2026 he was asked about the [Prosperity Dignity Project](/wiki/organizations/prosperity-dignity-project/)'s proposal to replace "the rich" with "people of wealth." He calculated that the change, which doubles the phrase from two syllables to four, would add roughly 11 million spoken hours a year to American conversation about taxation, and observed that since listeners retain only the first clause of a sentence about tax policy, "people of wealth" would be all they took away — "not a criticism of the phrase," he said, but "a description of what the phrase is for."
 
+Later that month he timed a 28-word felling warning approved by the [Intersectional Falling Collective](/wiki/organizations/intersectional-falling-collective/) of Arcata, Calif., as an alternative to the word "Timber." [He found](/2026-11-28/fifth-wave-intersectional-lumberjacks-yell-timber/) that it took 11.2 seconds to deliver, that the tree took 6.2 to fall, and that the tree would accordingly arrive in the middle of the word "part." Its first clause, he said, was "an excellent warning," and was "'Timber,' with seven more words on it."
+
 Dr. Kolbeck lives in Ann Arbor.
 
 ---
