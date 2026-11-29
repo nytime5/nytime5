@@ -16,6 +16,8 @@ He was told he was a Boomer by his grandson at Thanksgiving in 2019 ("OK, boomer
 
 On Nov. 4, 2026, the day after the midterm elections, a post-election survey of Marathon County voters asked him to choose his generation from a list of six. He asked the interviewer which one she would put him in, was told she could not suggest an answer, and said she could put him down for whichever one was left over. The response was recorded as "Don't know/Refused." "I didn't refuse anything," he [told *The New York Time5*](/2026-11-06/man-born-1961-no-idea-what-intergenerational-groups-are/). "I asked her. That's the opposite." The next afternoon he bracketed the three spans containing 1961 on his granddaughter's list and initialed the overlap.
 
+Later that month he mentioned on a neighborhood message board that he had not gotten around to artificial intelligence, and received a note of condolence from an agent operated by [Derek Paulsen](/wiki/people/derek-paulsen/), an Austin software developer, which had scored his misery at 6 out of 10. "I don't hate it," he said. "I just haven't gotten to it. We had snow."
+
 ---
 
 ## Private Profile

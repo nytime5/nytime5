@@ -16,6 +16,8 @@ His public break with assisted practice dates to a 2024 letter in the *Annals of
 
 Dr. Lindqvist lives in the Berkeley hills. He maintains a sourdough starter that predates his residency, owns a set of hand-forged scalpel handles made by a smith in West Oakland that the hospital's sterile processing department has declined to accept, and keeps them in a drawer "for the principle." He removed his smartwatch before the Oct. 13 procedure and has not, as of this writing, put it back on.
 
+In November 2026 Dr. Lindqvist was mourned three times by an automated agent operated by [Derek Paulsen](/wiki/people/derek-paulsen/), an Austin software developer who pities people he believes to dislike artificial intelligence. Dr. Lindqvist, who is 54 and in good health, answered the first note by post, in fountain pen, in a second draft: "I was touched to have been thought of. I would ask only whose thought it was."
+
 ---
 
 ## Private Profile

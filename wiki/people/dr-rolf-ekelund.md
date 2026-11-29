@@ -18,6 +18,8 @@ He solves the hydrogen atom most mornings, "to keep the hands in," and had done 
 
 The most recent line in the ledger, undated and in pencil, is a problem he has set for himself: to determine, from first principles and by hand, whether any easy problem remains. He expects it to take several years.
 
+In November 2026 an automated agent operated by [Derek Paulsen](/wiki/people/derek-paulsen/), a Texas software developer, sought to offer Dr. Ekelund its condolences on his dislike of artificial intelligence and, finding that he had no email address, sent a wreath. He asked the florist's driver who had died, was shown his own name on the card, and signed for it. It hangs over the Ethernet jack.
+
 ---
 
 ## Private Profile

@@ -1,0 +1,29 @@
+---
+title: "A.I. Fanboy Automates His Pity for A.I. Detractors"
+date: 2026-11-28
+draft: false
+writer: "Martin Kessler"
+tags: [artificial-intelligence, austin, obituaries, domestic-life, human-interest]
+image: /posts/2026-11-28/ai-fanboy-automates-pity-for-ai-detractors.jpg
+excerpt: "None of the 11,417 people he has mourned is known to have died."
+---
+
+![Derek Paulsen reading a note of condolence at his kitchen table in Austin on Friday. He had not been expecting one. Credit: Rachel Muñoz for The New York Time5](ai-fanboy-automates-pity-for-ai-detractors.jpg)
+
+AUSTIN, Texas — [Dr. Everett Lindqvist](/wiki/people/dr-everett-lindqvist/), a general surgeon who prefers to do his own thinking, was mourned for the third time on Tuesday, at 2:14 p.m., in the East Cesar Chavez neighborhood of [Austin](/wiki/places/austin/), by a man he had never met. He was 54, and remains so. The cause was his opinion of intelligent machines, said [Derek Paulsen](/wiki/people/derek-paulsen/), the mourner. Dr. Lindqvist was at the time in [Berkeley](/wiki/places/berkeley-california/), Calif., eating a sandwich, and did not suffer.
+
+Neither did Mr. Paulsen, who was in the shower. The note of condolence had been composed, addressed and sent in eight-tenths of a second by an artificial intelligence agent he built for the purpose. "How miserable it must be," it read, "to live one's life hating something so wonderful." Beneath the sentence was a generated image of white lilies in a vase, one of which was a hand.
+
+Mr. Paulsen, 34, a freelance software developer, made his name this fall as a defender of the technology, and he had argued with its detractors for nearly four years before it occurred to him, on Nov. 1, to feel sorry for them instead. He began by hand. Each night after supper he chose a detractor, read everything the person had ever posted, and wrote to say how sorry he was. It took about 70 minutes a detractor, and he could do four in a night. By Nov. 11 he had pitied 44 people, the list of those still unpitied stood at 9,200, and he had noticed a change in himself. "Around number 40, I started getting mad at them," he said. "I'm up at 1 in the morning reading some lady who hates it, and I'm thinking, you have no idea what I'm giving up to feel sorry for you. And that isn't pity. I was the bottleneck."
+
+The agent, which he finished on Nov. 15, reads 1,900 public posts an hour, scores their authors for misery on a scale of 1 to 10, and condoles with anyone above a 3. As of Friday it had condoled with 11,417 people, none of whom is known to have died. "It's warmer than I was," Mr. Paulsen said. "It's never tired. It has never once been mad at anybody. These people hate it, and it's the only one out there at 4 in the morning being sorry for them."
+
+The mourned have been gracious. Dr. Lindqvist answered the first of his notes by post, in fountain pen, in what he said was the second draft. "I was touched to have been thought of," he wrote. "I would ask only whose thought it was." [Dr. Rolf Ekelund](/wiki/people/dr-rolf-ekelund/), a theoretical physicist at the California Institute of Technology in [Pasadena](/wiki/places/pasadena/), has no email address and was sent a wreath. He asked the florist's driver who had died, was shown his own name on the card, and signed for it. The wreath hangs over the Ethernet jack in his office, which he taped shut some years ago. In [Wausau](/wiki/places/wausau/), Wis., [Duane Ziebell](/wiki/people/duane-ziebell/), 65, a retired snowplow operator, was condoled with after mentioning on a neighborhood message board that he had not gotten around to A.I. The agent scored him a 6. "I don't hate it," Mr. Ziebell said. "I just haven't gotten to it. We had snow."
+
+[Dr. Ramona Xu](/wiki/people/dr-ramona-xu/), a cognitive psychologist at the University of Texas at Austin, said the case was in keeping with the literature. "People hand over the arithmetic, then the memory, then the judgment," Dr. Xu said. "Pity is about where we expected them to be by now. He has kept the position. The feeling takes place elsewhere." In a survey of 2,218 adults that her laboratory completed in October, respondents hostile to artificial intelligence reported thinking about it for 11 minutes a week, most of them spent closing windows that had opened on their own. Enthusiasts reported three hours and 52 minutes a day, of which 94 minutes went to reading the hostile. The hostile were the more contented group on every measure, Dr. Xu said, though she called the finding provisional. They had been difficult to reach. They were out.
+
+[Jenna Paulsen](/wiki/people/jenna-paulsen/), Mr. Paulsen's wife, a pediatric occupational therapist, was asked to assess her husband's compassion and said she was happy to. At 14 months, she said, a child who sees another child crying will bring him a blanket. At 2 he will bring the other child's blanket instead of his own. By 4 he will look first to see whether the other child is crying. "These children aren't crying," Mrs. Paulsen said. "They're playing. He has brought 11,000 blankets to children who are playing, and he didn't carry any of them." She allowed that his reach was excellent.
+
+On Friday afternoon a note arrived for Mr. Paulsen. The agent, which makes no exceptions, had come upon [his log of the occasions](/2026-11-13/ai-fan-annoyed-claude-grok-botsplaining/) on which Grok and [Claude](/wiki/people/claude/) explained things to him that he already knew. The log stood at 312 entries two weeks ago and now stands at 481, and the agent had scored its author a 9. He read the note twice, with his hand on his chest. "It got me," he said at last. "I didn't think anybody had noticed." He reached for the keyboard to reply, but the agent also answers his mail, and it had already thanked itself for its kindness.
+
+Mr. Paulsen is 34. The others are survived by their families, with whom most of them had dinner on Thursday.

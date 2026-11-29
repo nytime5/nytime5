@@ -14,6 +14,8 @@ Dr. Xu received her Ph.D. in cognitive psychology from the University of Michiga
 
 She is frequently consulted by journalists covering the psychological dimensions of AI adoption and has testified before the Texas state legislature on the cognitive effects of AI in educational settings. She has described her field as "the study of what happens to people who stop doing the thinking but keep doing the deciding."
 
+In October 2026 her laboratory completed a survey of 2,218 adults on the time they spend thinking about artificial intelligence. Respondents hostile to it reported 11 minutes a week, most of them spent closing windows that had opened on their own. Enthusiasts reported three hours and 52 minutes a day, of which 94 minutes went to reading the hostile. The hostile were the more contented group on every measure, a finding Dr. Xu has called provisional, as they were difficult to reach. Asked about [Derek Paulsen](/wiki/people/derek-paulsen/), whose A.I. agent condoles with detractors on his behalf, she said that he had kept the position, and that the feeling took place elsewhere.
+
 ---
 
 ## Private Profile

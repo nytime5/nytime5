@@ -35,7 +35,7 @@ The city's newer industries have given it a second identity as a place where the
 
 ## Notable Residents
 
-- [Derek Paulsen](/wiki/people/derek-paulsen/), a freelance software developer in East Cesar Chavez, who in March 2026 lost track of whether he had written his own instructions and in October 2026 compared complaints about A.I. slop to complaining that a toddler is clumsy.
+- [Derek Paulsen](/wiki/people/derek-paulsen/), a freelance software developer in East Cesar Chavez, who in March 2026 lost track of whether he had written his own instructions and in October 2026 compared complaints about A.I. slop to complaining that a toddler is clumsy. In November 2026 he automated his pity for people who disagreed.
 - [Jenna Paulsen](/wiki/people/jenna-paulsen/), a pediatric occupational therapist in South Austin, who disagreed.
 
 ---
