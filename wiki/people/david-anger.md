@@ -30,6 +30,7 @@ Mr. S. Anger lives in Washington, D.C. He has described his hobbies as "reading 
 - "The Shadow Sector: How Global Destabilization Became a Growth Industry" — a 12,000-word analysis that the Pentagon described as "not inaccurate"
 - Breaking coverage of [Jorge Saurus](/wiki/people/jorge-saurus/)'s arrival through the CERN dimensional breach, filed within forty-eight hours of the event despite there being no official confirmation for another six months
 - An interview with the director of the National Security Agency in which the director inadvertently confirmed three programs he had intended to deny, which Mr. S. Anger attributed to "the conversational momentum of a well-structured question"
+- The [attack on the American economy](/2026-11-29/terrorist-cripples-economy-with-reasonable-arguments/) by [Anselm Quennell](/wiki/people/anselm-quennell/), including the existence, length and first sentence of a reply that remains classified
 
 ---
 

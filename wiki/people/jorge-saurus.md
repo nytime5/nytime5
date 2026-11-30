@@ -30,6 +30,7 @@ His relationship with George Soros has been a subject of sustained public confus
 - Appearance before the European Parliament's Committee on Dimensional Affairs, at which he described his activities as "philanthropy, differently understood" (2021)
 - Donation of $2.3 million to both the incumbent and the challenger in a Guatemalan municipal election, which he described as "a hedge" (2022)
 - Reported commissioning of a submersible vessel with conference facilities, referred to in shipping registries as *The Invisible Hand* (2023)
+- Condemnation of the attack on the American economy by [Anselm Quennell](/wiki/people/anselm-quennell/), a former strategist at [CHAOS](/wiki/organizations/chaos/): "We fund both sides of the argument. We do not fund the end of it, which is a distinction my critics consistently fail to appreciate" (2026)
 
 ---
 

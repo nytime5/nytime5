@@ -18,6 +18,8 @@ On Nov. 4, 2026, the day after the midterm elections, a post-election survey of 
 
 Later that month he mentioned on a neighborhood message board that he had not gotten around to artificial intelligence, and received a note of condolence from an agent operated by [Derek Paulsen](/wiki/people/derek-paulsen/), an Austin software developer, which had scored his misery at 6 out of 10. "I don't hate it," he said. "I just haven't gotten to it. We had snow."
 
+At Thanksgiving in 2026, ten days into the [attack](/2026-11-29/terrorist-cripples-economy-with-reasonable-arguments/) of [Anselm Quennell](/wiki/people/anselm-quennell/), he gave his opinion of the thermostat, as he does every year, and his son-in-law said that was a good point and turned it down. "Then nobody knew what to do," he said. "We had the pie early."
+
 ---
 
 ## Private Profile

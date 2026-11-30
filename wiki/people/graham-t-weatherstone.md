@@ -16,6 +16,8 @@ Mr. Weatherstone holds a Master of Arts in political science from American Unive
 
 He is the author of *The Vital Center Holds: A Defense of Reasonable People* (PublicAffairs, 2023), which received mixed reviews, with critics noting that the book's central argument — that the truth always lies between two extremes — became increasingly difficult to sustain as the examples grew more complex.
 
+In November 2026 two federal agencies attributed to him, for three days, a network of 4.1 million personas with which [Anselm Quennell](/wiki/people/anselm-quennell/) had [crippled the American economy](/2026-11-29/terrorist-cripples-economy-with-reasonable-arguments/) by posting reasonable arguments. He was cleared after analysts reviewed all 487 of his columns and could not identify a reader who had changed his mind.
+
 Mr. Weatherstone lives in Bethesda, Maryland, and serves on the board of the National Institute for Civic Discourse, an organization he co-founded.
 
 ### Selected Columns

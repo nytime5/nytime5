@@ -22,9 +22,10 @@ The organization's activities have focused on what analysts describe as "soft de
 ### Notable Operations
 
 - "Project Ouroboros" (2009) — a disinformation campaign so layered that CHAOS's own analysts reportedly lost track of which narratives were theirs and which were organic, a development the organization described as "a success metric"
-- The 2015 publication of a 200-page white paper on "Optimal Disorder Theory" in the *Journal of Strategic Studies*, authored under a pseudonym later identified as a CHAOS senior strategist
+- The 2015 publication of a 200-page white paper on "Optimal Disorder Theory" in the *Journal of Strategic Studies*, authored under a pseudonym later identified as a CHAOS senior strategist, [Anselm Quennell](/wiki/people/anselm-quennell/), who left in 2024 after the organization's journal rejected his next paper, "On Concession," as irresponsible
 - A 2020 initiative to simultaneously fund opposing sides of seventeen municipal referendums across nine countries, which Mr. Saurus, then a donor, described as "ideological diversification in its purest form"
 - The 2024 hack of a United Nations internal email system, after which CHAOS released only the most banal messages, describing the operation as "a statement about the mundanity of institutional power"
+- The organization's first condemnation of an attack, issued in November 2026, after Mr. Quennell [flooded American social media with reasonable arguments](/2026-11-29/terrorist-cripples-economy-with-reasonable-arguments/)
 
 ---
 
