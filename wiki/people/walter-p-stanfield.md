@@ -16,6 +16,8 @@ The phrase does not appear in any episode of *Star Trek: The Next Generation*, n
 
 Mr. Stanfield, 58, was born in Jackson, Michigan, and graduated from Eastern Michigan University in 1989 with a bachelor's degree in business administration. He has lived in Ypsilanti since 1995 and on Perrin Street since 2002. He is married to Marlene Stanfield, a dental hygienist, and has two adult children, neither of whom lives in the state of Michigan.
 
+In December 2026 Mr. Stanfield declared himself "broadly sympathetic" to [Colleen Marchbanks](/wiki/people/colleen-marchbanks/), the wife of a longtime customer, who has declined for twenty-five years to watch *The Lord of the Rings* in English. "You say the line the way it was said, or you don't say it at all," he said, adding that he holds himself to the same standard when quoting Captain Picard. Told that Ms. Marchbanks has read the novels in English nine times, he said, "Jaunty look, petard."
+
 ---
 
 ## Private Profile

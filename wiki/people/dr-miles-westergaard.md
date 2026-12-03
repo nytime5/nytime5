@@ -12,6 +12,8 @@ first-appearance: 2026-04-01
 
 Dr. Westergaard received his Ph.D. from the University of Edinburgh and has published extensively on hyperbole, intensifiers, and the social function of imprecision in everyday speech. He is frequently quoted in media stories involving language disputes, a role he has described as "being the person who tells people that language is not broken, they just don't like it."
 
+Since 2014 he has corresponded with [Colleen Marchbanks](/wiki/people/colleen-marchbanks/) of [Ypsilanti](/wiki/places/ypsilanti/), who will not watch the film adaptation of *The Lord of the Rings* until it is performed in Westron, Sindarin, and the story's other original languages, without subtitles. She first wrote to ask whether a Westron soundtrack could be produced by reconstruction. He replied that Tolkien recorded only a few dozen words of the language, most of them hobbit names, and in December 2026 told *The New York Time5* that she had "arranged matters so that the alternative is the total loss." He has since qualified his best-known claim: some languages, he now allows, are not broken but "unavailable."
+
 He lives in Ann Arbor, Michigan.
 
 ---
