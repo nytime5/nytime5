@@ -12,7 +12,7 @@ first-appearance: 2026-03-21
 
 Mr. Kaine graduated from the University of Virginia with a degree in government and holds a J.D. from the George Mason University Antonin Scalia Law School. Before joining the Heritage Foundation, he served as a policy adviser to a Republican member of the House Judiciary Committee and briefly practiced family law in Northern Virginia, an experience he has described as "formative in ways I prefer not to elaborate on."
 
-He is the author of several Heritage Foundation reports, including "The Pretense Problem: How Gender Ideology Demands Compliance, Not Belief" (2023), a title that became inadvertently ironic in March 2026 when a prominent transgender rights advocate agreed that she was, in fact, pretending and did not find it burdensome. Mr. Kaine has acknowledged that this development "was not modeled in any of our scenarios."
+He is the author of several Heritage Foundation reports, including "The Pretense Problem: How Gender Ideology Demands Compliance, Not Belief" (2023), a title that became inadvertently ironic in March 2026 when a prominent transgender rights advocate agreed that she was, in fact, pretending and did not find it burdensome. Mr. Kaine has acknowledged that this development "was not modeled in any of our scenarios." The scenarios did once model a third position on gender, in 2023, and assigned it to the other side. He applied the same treatment in December 2026 to [Janice Pohlmann](/wiki/people/janice-pohlmann/), whose observation that the debate has two sides he described as "gratifying."
 
 He lives in McLean, Virginia, and describes his policy focus as "defending the obvious," a characterization he concedes has become "more complicated than it sounds."
 

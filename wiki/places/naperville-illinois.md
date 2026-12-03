@@ -15,6 +15,8 @@ The city's civic center is its Riverwalk, a landscaped promenade of brick paths,
 
 Naperville is home to a large population of software engineers, project managers and others professionally trained to identify risk, maintain spreadsheets and escalate. Among them is [Glenn Torrance](/wiki/people/glenn-torrance/), who operates a satirical news website from his home office as a survival strategy against artificial superintelligence and, since 2025, has maintained a commodity reserve of erectile dysfunction medication in his basement against the collapse of the electrical grid.
 
+Another is [Janice Pohlmann](/wiki/people/janice-pohlmann/), a payroll administrator on a cul-de-sac off 95th Street, who on Thanksgiving Day 2026 observed from the head of her dining table that the transgender debate being conducted across it was so binary. Neither side of the table agreed, and both have since assigned her to the other one.
+
 ---
 
 ## Private Profile

@@ -14,6 +14,8 @@ Ms. Kirkwood, 43, graduated from Georgetown University with a degree in public p
 
 She gained national attention in March 2026 after publicly agreeing with the characterization — typically deployed as a criticism by opponents of transgender rights — that she "doesn't mind pretending men are women." The statement, offered during a newspaper interview with apparent equanimity, produced what commentators on both sides of the gender debate described as a moment of total rhetorical disorientation. Allies expressed alarm. Opponents expressed confusion. Ms. Kirkwood expressed nothing in particular.
 
+In December 2026 she agreed with [Janice Pohlmann](/wiki/people/janice-pohlmann/), a [Naperville](/wiki/places/naperville-illinois/) woman who had observed that the transgender debate is binary, and said she had been on one side of it for fifteen years without noticing its shape. She described her side as "perfectly adequate" and said she would stay on it.
+
 Ms. Kirkwood has described her advocacy philosophy as "radically unbothered." She has said that she arrived at her position not through ideology but through what she calls "the basic arithmetic of politeness," a framework she has applied to transgender rights, neighborly relations, and her mother's meatloaf.
 
 She lives in the Dupont Circle neighborhood of Washington, D.C. Her office contains a water cooler she considers temperamental, a filing cabinet she has never opened, and a framed poster that reads "Trans Rights Are Human Rights," which she hung in 2018.

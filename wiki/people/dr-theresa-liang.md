@@ -16,6 +16,8 @@ Her most cited paper, "Adversarial Collapse: What Happens When One Side Stops Pl
 
 Dr. Liang has been consulted by journalists, think tanks, and one confused Heritage Foundation working group on the phenomenon she now refers to as "the Kirkwood Capitulation," a term the subject of the phenomenon has rejected.
 
+In December 2026 she analyzed the case of [Janice Pohlmann](/wiki/people/janice-pohlmann/), a [Naperville](/wiki/places/naperville-illinois/) payroll administrator who had declared the transgender debate binary and declined to join either side of it. Dr. Liang found that the debate had converted Mrs. Pohlmann's third position into a second debate, over whether the first was binary, which itself had two sides. She has described the mechanism as a two-stroke engine, in which each attempt to leave a binary fuels the next one.
+
 She lives in Evanston, Illinois, and describes her field as "the study of why people keep arguing after they have stopped listening."
 
 ---
