@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <rect width="32" height="32" fill="#1a1a1a"/>
-  <text x="16" y="27" text-anchor="middle" font-family="'Old English Text MT', 'UnifrakturMaguntia', Georgia, serif" font-weight="bold" font-size="32" fill="#ffffff">5</text>
+  <!-- "5" from UnifrakturMaguntia (SIL OFL 1.1), the masthead face, as outlines -->
+  <path fill="#ffffff" transform="translate(8.0114 27.7840) scale(0.016592 -0.016592)" d="M709 471Q688 755 417 758Q279 761 151 628Q110 596 110 644Q140 815 165.5 1006.5Q191 1198 174 1388Q148 1437 219 1417Q402 1360 541.0 1370.5Q680 1381 786 1431Q799 1437 806.0 1428.5Q813 1420 808 1411Q745 1260 615.5 1202.0Q486 1144 263 1186Q243 1189 243 1170Q236 1051 216 935Q216 914 233 918Q349 975 483 970Q696 962 810.0 816.5Q924 671 921 483Q924 281 781.5 135.0Q639 -11 471 -13Q303 -14 192.0 42.5Q81 99 46 234Q33 287 61.0 332.0Q89 377 152 379Q214 379 248.0 324.5Q282 270 284 184Q289 120 330.0 76.0Q371 32 469 38Q596 44 662.0 164.0Q728 284 709 471Z"/>
 </svg>
