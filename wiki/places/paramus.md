@@ -18,6 +18,8 @@ The borough's public schools are consistently ranked among the top in Bergen Cou
 
 East Ridgewood Avenue, a residential street of split-level ranches, has become the borough's most closely reported block. Its residents include [Dennis P. Hagerty](/wiki/people/dennis-p-hagerty/), whose relationship with residential bidet technology has twice required medical or marital intervention, and his next-door neighbor [Phil Amato](/wiki/people/phil-amato/), a retired Department of Code Enforcement inspector whose long-running conversation with himself became, in the fall of 2025, a one-sided one.
 
+The borough's retail floors are where national launches are first tested on Bergen County. In December 2026 the Estée Lauder counter at the Nordstrom in Garden State Plaza sold out of **Cleaning Lady**, a $345 fragrance meant to evoke a house in the hour after the housekeeper has gone, by two in the afternoon of its first day. Among the borough's residents is [Lucía Montalvo](/wiki/people/lucia-montalvo/), a housekeeper whose clients gave her bottles of it that week and asked her to wear it while she cleaned.
+
 ---
 
 ## Private Profile
