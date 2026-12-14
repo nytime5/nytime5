@@ -36,6 +36,6 @@ The municipal building at 7500 Maple Avenue carries two names, joined by a dash:
 
 ## Notable Residents
 
-- [Brendan Vossmeier](/wiki/people/brendan-vossmeier/), 34, a writer and self-described organizer whose thirteen-year failure to register to vote has, in his own account, become a sustained act of anti-patriarchal resistance.
+- [Brendan Vossmeier](/wiki/people/brendan-vossmeier/), 34, a writer and self-described organizer whose thirteen-year failure to register to vote has, in his own account, become a sustained act of anti-patriarchal resistance. Since May 2026 his [Courtwell](/wiki/organizations/courtwell/) dating agent has been in a relationship, on his behalf, with [Kayleigh](/wiki/people/kayleigh/), a romance-scam bot; the agent has proposed dinner on Carroll Avenue sixty-one times.
 - [Kenneth Ebersole](/wiki/people/kenneth-ebersole/), 64, a retired title examiner on Tulip Avenue whose 2026 objection to the word "community" was admitted by the [National Council of the Easily Annoyed](/wiki/organizations/national-council-of-the-easily-annoyed/) as a reservation and then treated as grounds to renew his membership through 2028.
 - [Evelyn Garvey](/wiki/people/evelyn-garvey/), 71, who has chaired the council's Montgomery County chapter since 2012, lives four doors from Mr. Ebersole and considers his annoyance at the word perfectly normal.

@@ -32,6 +32,7 @@ The city's newer industries have given it a second identity as a place where the
 
 - The University of Texas at Austin, where [Dr. Ramona Xu](/wiki/people/dr-ramona-xu/) directs the Human-Computer Interaction and Cognition Lab and studies the blurring of human and machine authorship.
 - Tesla's headquarters and Gigafactory, on the city's southeastern edge, where internal documents have reportedly distinguished trucks from "sistrucks."
+- [Courtwell](/wiki/organizations/courtwell/), a start-up whose A.I. agents date on behalf of clients too busy to, one of which has been in a relationship with a romance-scam bot since May 2026.
 
 ## Notable Residents
 
