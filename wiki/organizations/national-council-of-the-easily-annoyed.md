@@ -11,7 +11,7 @@ first-appearance: 2026-11-02
 
 The **National Council of the Easily Annoyed** is the governing body of the [easily annoyed community](/wiki/phenomena/easily-annoyed-community/). Founded in Washington in 1971, it has 38,612 members in all fifty states, 171 chapters, a charter of twenty-six articles and an annual member survey whose response rate in 2025 was 91.7 percent. Its object and purpose, under Article 2 of the charter, is "to represent persons who are easily annoyed, and to see that their annoyance is recorded." It is governed by a board of thirteen governors elected to staggered three-year terms and has a national staff of eleven. Its general counsel since 2002 has been [Naomi Kurtzberg](/wiki/people/naomi-kurtzberg/).
 
-The council reads the two halves of Article 2 as one. It represents its members chiefly by placing their annoyance on the record, and since 1971 it has filed 2,317 comments in federal, state and municipal comment periods, each asking that its members' annoyance be made part of the record. None has asked that anything be stopped.
+The council reads the two halves of Article 2 as one. It represents its members chiefly by placing their annoyance on the record, and since 1971 it has filed 2,318 comments, all but one of them in federal, state and municipal comment periods, each asking that its members' annoyance be made part of the record. None has asked that anything be stopped.
 
 ### History
 
@@ -53,6 +53,10 @@ In 2026 the council received [its first reservation against Article 1](/2026-11-
 
 The reservation was circulated on Oct. 12. By Oct. 30 the council had received 1,114 objections, more than had been filed against all 4,118 previous reservations combined. The period closes on Jan. 10, 2027, and at Mr. Ebersole's request the general counsel's office is sending him a copy of each objection. [Dr. Cassandra Murch](/wiki/people/dr-cassandra-murch/), a senior fellow at the [Center for Nonparticipation Studies](/wiki/organizations/center-for-nonparticipation-studies/), which has maintained for most of a decade a standing seminar on whether an explicitly undertaken refusal to participate constitutes a participation, has described the memorandum as the first answer to that question she had seen in writing from a body with the authority to give one.
 
+### The proclamation of Dec. 10
+
+Item 57 of the questionnaire is "being told to calm down." In the 2025 survey it was rated "very" or "extremely" by 72.6 percent of respondents, the fifth-highest share of the 140 items. On Dec. 10, 2026, the President signed a proclamation calling upon all Americans to calm down, and by Dec. 14 the council had received 8,940 letters concerning it, more than it had received on any matter since 1971. The council filed a comment on the proclamation, its 2,318th, asking that its members' annoyance be made part of the record. It was the first the council had filed outside a comment period, a proclamation having neither a comment period nor a record. "The council has filed a comment regardless," Ms. Kurtzberg said. "It does not ask that the proclamation be withdrawn. It asks that the annoyance be recorded, and on that basis the council has recorded it." The membership office is scoring the letters.
+
 ---
 
 ## Private Profile
@@ -61,7 +65,7 @@ The reservation was circulated on Oct. 12. By Oct. 30 the council had received 1
 
 **The comedy:** Total procedural seriousness. The council never tells a member that a matter is small. Every complaint it receives is, procedurally, evidence of eligibility, so that a complaint about the council is also a qualification for it, and every objection to the reservation of [Kenneth Ebersole](/wiki/people/kenneth-ebersole/) has been scored like any other letter. This must never be written as a trap. It is the council's idea of respect, and it descends from the founding night: the council is the one institution in its members' lives that will never tell them no one else has complained.
 
-**House doctrine:** An unpublished internal maxim attributed to Ms. Kurtzberg, which she gives to new staff of the membership office: "Most organizations treat a complaint as a problem to be resolved. We treat it as the relationship." The council records and does not remedy. None of its 2,317 filings has asked that anything be stopped, and the music in the Vermont Avenue elevators ended in 1979 without the council having asked.
+**House doctrine:** An unpublished internal maxim attributed to Ms. Kurtzberg, which she gives to new staff of the membership office: "Most organizations treat a complaint as a problem to be resolved. We treat it as the relationship." The council records and does not remedy. None of its 2,318 filings has asked that anything be stopped, and the music in the Vermont Avenue elevators ended in 1979 without the council having asked.
 
 **The members:** Courteous, articulate and exact. They do not shout; they specify. Their letters are well organized and often long, and their objections are, as Mr. Ebersole found, on the whole well argued. They are not unhappy people, and the council is not an unhappy place. Ms. Garvey's view that it is the easiest thing in the world to run is correct and should be written as correct.
 

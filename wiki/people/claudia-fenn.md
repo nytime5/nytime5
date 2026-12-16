@@ -16,6 +16,8 @@ She has described the partition of the United States as "the most significant in
 
 Ms. Fenn lives in San Francisco and is known in the House for her ability to create procedural mechanisms for legislation that did not have one five minutes earlier.
 
+In December 2026 she extended the practice to a presidential proclamation, creating a Subcommittee on National Composure at 9:40 a.m. on Dec. 11 to give the proclamation calling upon all Americans to calm down a jurisdictional home in the House. Its first hearing, gaveled to order at 10 a.m., was recessed for disorder four times in its first forty-seven minutes. The subcommittee has not adopted its rules.
+
 ---
 
 ## Private Profile

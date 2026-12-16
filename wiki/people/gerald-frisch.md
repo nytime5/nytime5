@@ -14,6 +14,8 @@ Mr. Frisch was born in Columbus, Ohio, and attended Ohio State University, where
 
 He has described himself as "one of the last people in this building who still believes the Constitution is a load-bearing document rather than a suggestion."
 
+In December 2026 he voted against the motion to proceed to a resolution expressing the sense of the Senate that the American people are calm, on the ground that the resolution, by affirming the President's proclamation calling upon all Americans to calm down, conceded to the President an authority over the composure of the governed that Article II does not contain. He told reporters afterward that he was calm, that he had been calm before the proclamation and that he did not require the executive branch to tell him so. The Senate Press Gallery's audio log recorded the remarks at 94 decibels, a reading he attributed to the acoustics of the corridor.
+
 ---
 
 ## Private Profile

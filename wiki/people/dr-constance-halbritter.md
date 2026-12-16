@@ -14,6 +14,8 @@ Dr. Halbritter received her M.D. from the Yale School of Medicine in 1996 and co
 
 She is the lead author of the working group paper that introduced Patriotic Derealization Syndrome to the *Diagnostic and Statistical Manual of Mental Disorders* in 2026, a designation she has described in public remarks as "long overdue, even if the precipitating stimulus had been hoped, in the early drafts, to be a class of stimuli rather than a single individual." She is the author of *The Civic Patient: Toward a Clinical Framework for Political Affect* (Columbia University Press, 2024) and the author or coauthor of more than seventy peer-reviewed articles, including the widely cited "Architectural Absence: Toward a Vocabulary for Patients Who Report a Country They Cannot Find" (*American Journal of Psychiatry*, 2025).
 
+In December 2026, after the center's National Composure Index fell 41 percent in the week of the presidential proclamation calling upon all Americans to calm down, she said that the center's patients had not failed to comply. "Most of them tell us they tried," she said. "The difficulty is that an instruction to calm down, when it is issued by the precipitating stimulus, presents clinically as a further stimulus." She has said the center expects to propose a term for the presentation by spring 2027.
+
 Dr. Halbritter lives in Bethesda with her husband, a retired epidemiologist, and serves on the editorial boards of *JAMA Psychiatry* and the *Journal of Affective Disorders*.
 
 ---
