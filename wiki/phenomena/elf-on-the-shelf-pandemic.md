@@ -22,13 +22,27 @@ The earliest record of the outbreak is a spiral notebook kept by [Lucía Montalv
 
 In children, the principal symptom is a sudden and sustained improvement in behavior, for which no treatment is recommended. In adults, it is a persistent sense of being watched, which the C.D.C. describes as accurate. Parents who had moved a household's original elf themselves every night report that they have not moved the others.
 
+### Variants
+
+On Dec. 16, 2026, less than a day after the pandemic declaration, the C.D.C. confirmed that the outbreak had mutated. In every variant the rhyme is conserved, while the figure and the surface it sits on both change, a pattern researchers call rhyme-conserved mutation. The W.H.O., which ordinarily assigns new variants Greek letters, said these had arrived already named. Five variants were confirmed on the first day:
+
+- **Spock on a Dock**, the most widespread, on piers, docks and marina floats in every coastal state from Virginia to Maine. Some 4,100 lined Pier 3 in [New Bedford, Massachusetts](/wiki/places/new-bedford/), on the first morning. Its principal symptom in adults is a persistent sense of having said something illogical, which the C.D.C. describes as usually accurate. Figures in red or gold shirts are under examination as possible subvariants.
+- **Shrek on a Deck**, on residential decks across northern New Jersey, where it settles between balusters spaced wider than code allows.
+- **Yoda on a Soda**, in grocery beverage aisles cleared of elves the day before.
+- **Luigi on a Squeegee**, on the scaffolds of window-washing crews.
+- **Tom and Jerry on a Dictionary**, at the Library of Congress, which reopened its reading rooms after clearing its shelves of elves and closed them again twenty minutes later.
+
+Every variant had been suggested first, in a Facebook post beginning "Instead of Elf on the Shelf, how about," a format that has circulated every December since 2017. The C.D.C. now treats the archive of these posts, more than 40,000 distinct suggestions, as a list of candidate variants, none of which it has been able to rule out. Dr. Corbett has said that the shelf-clearance guidance probably supplied the selective pressure: with the shelves emptied, the organism took up the most popular of the alternatives. "With most pathogens, mutation is random," she said. "This one is taking suggestions."
+
 ### Guidance
 
-The C.D.C.'s interim guidance of Dec. 15, 2026, reads in part, "Do not touch, move, reposition or name the elves." Households are advised to clear their shelves of all objects, to install no new shelving before Dec. 26, and not to name any elf that arrives.
+The C.D.C.'s interim guidance of Dec. 15, 2026, reads in part, "Do not touch, move, reposition or name the elves." Households were advised to clear their shelves of all objects, to install no new shelving before Dec. 26, and not to name any elf that arrives. On Dec. 16 the agency rescinded the advice to clear shelves, asked households to put everything back on them, and added a line asking Americans to stop suggesting alternatives. The guidance does not say whether the prohibition on touching extends to the variants.
 
 ### Projected Course
 
-Federal models project that new cases will fall to zero overnight on Dec. 24, when the elves are scheduled, under the book, to return to the North Pole until the following season. The projection assumes that the elves keep to the schedule and that the North Pole can receive about two billion of them in a single night. The North Pole has not responded to requests for comment.
+Federal models originally projected that new cases would fall to zero overnight on Dec. 24, when the elves are scheduled, under the book, to return to the North Pole until the following season. The projection assumed that the elves would keep to the schedule and that the North Pole could receive about two billion of them in a single night. The North Pole has not responded to requests for comment.
+
+The C.D.C. withdrew the projection on Dec. 16, because none of the variants is described in the book and none has a stated departure date. The revised model gives Spock on a Dock a projected course the agency describes only as long.
 
 ---
 
@@ -38,6 +52,8 @@ Federal models project that new cases will fall to zero overnight on Dec. 24, wh
 
 **Rules of the outbreak:** Everything the book says about the elves is true and is treated as epidemiological fact: they move only when unobserved, they report nightly to the North Pole, they lose their magic if touched, they receive it when named, and they leave on Christmas Eve. Public-health guidance follows from the book. No one ever sees an elf move.
 
-**Sources:** Dr. Corbett for curves and modeling; Lucía Montalvo for counts on the ground; the C.D.C. for guidance, paraphrased or quoted from documents. The North Pole never responds to requests for comment.
+**Rules of mutation:** A variant keeps the rhyme and swaps both the figure and the surface. It must first have been suggested in an "Instead of Elf on the Shelf, how about" post. Variants are not in the book, so the book's rules (departure on Christmas Eve, loss of magic on contact) do not cover them, and nobody knows what does. Prefer fictional characters and objects for variants; avoid variants built on real living people.
 
-**Open threads:** Whether the elves actually leave on Dec. 24, 2026, and whether the North Pole could receive them. The size of the gap between elves counted and elves sold. The Emory center's promised pre-season elf forecast for 2027, due the day after Thanksgiving.
+**Sources:** Dr. Corbett for curves and modeling; Lucía Montalvo for counts on the ground; [Marvin Hennessey](/wiki/people/marvin-hennessey/) for the docks; [Phil Amato](/wiki/people/phil-amato/) for decks and their balusters; the C.D.C. for guidance, paraphrased or quoted from documents. The North Pole never responds to requests for comment.
+
+**Open threads:** Whether the elves actually leave on Dec. 24, 2026, and whether the North Pole could receive them. Whether the variants leave at all. Whether the prohibition on touching covers Spocks. The red- and gold-shirted Spock subvariants. The size of the gap between elves counted and elves sold. The Emory center's promised pre-season elf forecast for 2027, due the day after Thanksgiving.

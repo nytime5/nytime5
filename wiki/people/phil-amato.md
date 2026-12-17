@@ -14,6 +14,8 @@ Mr. Amato first appeared in *The New York Time5* in March 2026, retrieving his r
 
 Since June 2026 he has been seeing [Dr. Judith Fenn-Caraway](/wiki/people/dr-judith-fenn-caraway/), a Ridgewood clinical psychologist who specializes in marital communication, at the urging of his daughter. Dr. Fenn-Caraway completed his intake on her couples form, twice.
 
+In December 2026, when the [Elf on the Shelf pandemic](/wiki/phenomena/elf-on-the-shelf-pandemic/) mutated into Shrek on a Deck, the Shreks on the deck on the next street settled between its balusters, the ones he has long estimated from the sidewalk at four and five-eighths inches apart. He considered the outcome predictable. "Four inches, a Shrek doesn't fit. Four and five-eighths, he fits," he said. "I'd have written that deck up." He said he had been discussing it with himself since 7 a.m.
+
 His garage, which contains a pegboard of forty-one hand tools hung inside marker outlines of themselves, a workbench, and a folding chair, is regarded on the block as exemplary.
 
 ### Notable Statements
@@ -22,6 +24,7 @@ His garage, which contains a pegboard of forty-one hand tools hung inside marker
 - "I don't let me finish. I'm aware that I don't let me finish."
 - "I try not to take it personally. It isn't about me. I know that. I know where I'm coming from."
 - "It's the jughandle." — on the suggestion that his rants reflect a national condition
+- "Four inches, a Shrek doesn't fit. Four and five-eighths, he fits." — December 2026
 
 ---
 

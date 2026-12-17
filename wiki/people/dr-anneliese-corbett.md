@@ -14,11 +14,16 @@ Dr. Corbett received her M.D. from the University of Michigan and her Ph.D. in e
 
 In December 2026 she became the principal outside modeler of the [Elf on the Shelf pandemic](/wiki/phenomena/elf-on-the-shelf-pandemic/). She estimated its reproduction number at about six and acknowledged that her center had no mechanism for it, since no transmission event had been observed. In the absence of a peer-reviewed literature she has treated the illustrated book packaged with each elf as the primary source, and has said publicly that it "has been right about everything." She has also said that the federal projection of zero new cases after Dec. 24 depends on the capacity of the North Pole to receive some two billion elves in one night, a figure she has asked for and not been given.
 
+The next day, when the pandemic mutated into Spock on a Dock and four other variants, she attributed the mutation to selective pressure from the federal advice to clear shelves, and observed that each variant had first been suggested on Facebook. She has rejected the argument that the variants are separate outbreaks on the ground that the rhyme is conserved. She has said she would like the elves back.
+
 ### Notable Statements
 
 - "With most pathogens, the vulnerable moment is the jump from one host to the next, because that is when you can see it." — December 2026
 - "We have a reproduction number of about six and no mechanism."
 - "Two billion elves are flying to a single address on the same night. That address has not shared its capacity with us."
+- "With most pathogens, mutation is random. This one is taking suggestions." — on the variants
+- "The rhyme is conserved and everything else has changed. That is a variant."
+- "We understood the elves. We had a book. We knew when they were leaving. We would like them back."
 
 ---
 

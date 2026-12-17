@@ -16,6 +16,8 @@ She wore the fragrance for the first time on a Wednesday, at a house whose owner
 
 Later that month her spiral notebook became the earliest record of the [Elf on the Shelf pandemic](/wiki/phenomena/elf-on-the-shelf-pandemic/). She had begun counting the elves on her clients' shelves in late November, when it became impractical to dust around them, and at the house she cleans on Tuesdays recorded one elf on Dec. 1, six on Dec. 8 and thirty-seven on Dec. 15. The family told her it had bought one, in 2014. The Centers for Disease Control and Prevention reproduced her counts, with attribution, as Figure 1 of its interim guidance. Every client has since asked her not to touch the elves, and she stopped dusting shelves on Dec. 2. She plans to resume on Dec. 29.
 
+The next day, when the pandemic mutated, the Tuesday house kept its thirty-seven elves and acquired eleven Shreks on its deck. The family called to ask whether the deck now had to be cleared. "I said, 'I don't do decks,'" Ms. Montalvo said.
+
 ---
 
 ## Private Profile

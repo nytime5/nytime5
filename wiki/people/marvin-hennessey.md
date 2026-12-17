@@ -16,6 +16,8 @@ He is a member of the Fishermen's Pension Trust, the Fairhaven-New Bedford Fishe
 
 Mr. Hennessey's adult son, Cole Hennessey, died on April 21, 2026, of what the Bristol County medical examiner classified as a [rapid-onset cranial pressure event](/wiki/phenomena/rapid-onset-cranial-pressure-event/) sustained while reading the Wikipedia entry on the Jones Act.
 
+On the morning of Dec. 16, 2026, some 4,100 Spock figures, the Spock on a Dock variant of the [Elf on the Shelf pandemic](/wiki/phenomena/elf-on-the-shelf-pandemic/), lined Pier 3, where he ties up the *Eleanor Mae*. The boat did not sail, because federal guidance prohibits touching the elves and does not say whether the prohibition extends to Spocks. "I told the harbormaster, does the thing about not touching them cover these," he said. "He said he'd find out. He hasn't found out."
+
 ---
 
 ## Private Profile
