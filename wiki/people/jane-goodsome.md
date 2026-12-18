@@ -26,6 +26,7 @@ She is known for filing stories weeks after deadline, a practice the paper has a
 - A six-part investigation into corvid tool use in Portland, Oregon, which prompted the city to reclassify crows as "skilled laborers" for zoning purposes
 - The great Pacific octopus escape of 2024, covered from inside the tank
 - A study of courtship among survivalists and a vibe thinker in Bozeman, Montana, conducted over 11 consecutive Tuesdays in 2026 from behind a rack of snowshoes
+- The reclassification of the Republican members of Congress as vertebrates in December 2026, which she covered from the Senate press gallery and the Ohio Clock Corridor
 
 ---
 

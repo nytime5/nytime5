@@ -16,6 +16,8 @@ She is a frequent expert witness in animal welfare cases and has testified befor
 
 In November 2026 she classified [Evan Mapes](/wiki/people/evan-mapes/), a Montana man who hopes to benefit from his good relations with a future superintelligence, as a satellite male of the kind found in the ruff (*Calidris pugnax*), with the distinction that his dominant male does not exist yet. "I have not seen a bird do that," she said. She cautioned him, through a reporter, that the quokka gets along with everyone and is confined almost entirely to one island.
 
+In December 2026 the Smithsonian Institution's National Museum of Natural History asked her to review the data on which it reclassified the Republican members of Congress as vertebrates. She concluded that the trait had been present in the population all along and had been selected against until the midterm elections changed the habitat. "An animal does not grow a spine in a habitat where the spine is what gets it eaten," she said. She noted that the peppered moth (*Biston betularia*) took about fifty years to darken around [Manchester](/wiki/places/manchester/), against the conference's six weeks, and asked to see the data again.
+
 Dr. Whitfield lives on Rottnest Island for approximately nine months of the year and in Perth for the remaining three, a ratio she considers "a reasonable compromise with human society."
 
 ---

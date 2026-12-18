@@ -16,6 +16,8 @@ In March 2026 she presented to reporters the West Wing Express, a forty-two-seat
 
 In December 2026, at the first briefing after the President's proclamation calling upon all Americans to calm down, she described the proclamation as "a tremendous success" and the National Composure Index of the [Bethesda Center for Civic Affective Disorders](/wiki/organizations/bethesda-center-for-civic-affective-disorders/), which had fallen 41 percent in the week the proclamation was issued, as "a very unfair index." Asked whether the President was himself calm, she asked the reporter to calm down. The White House transcript records the following eleven minutes as "(Crosstalk.)"
 
+Later that month, after the Smithsonian Institution reclassified the Republican members of Congress as vertebrates, she said the President welcomed the decision. "Everything these people have, the President gave them, and that includes the spines," she said. "The spines are a tremendous success for the President." Asked whether the President could take them back, she said that he could, and took the next question.
+
 ---
 
 ## Private Profile
