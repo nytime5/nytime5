@@ -24,6 +24,8 @@ He is the author of *Bridges from Classical to Nonmonotonic Logic* (King's Colle
 
 In November 2026 he wrote to [Eric the Red](/wiki/people/eric-the-red/) to point out that the claim that no true Viking is afraid of immigrants could not be refuted by any observation, a difficulty he noted is usually illustrated with a Scotsman. Eric replied that he had known two Scots and that neither was afraid of anyone. Mr. Makinson has not yet found the flaw in the reply, which he does not believe to be sound.
 
+In December 2026 he received the first claimed solution to his paradox in sixty-one years that he could not refute, from [Noel Stettner](/wiki/people/noel-stettner/), who had begun identifying as always correct and suggested that Mr. Makinson could likewise identify as having solved the paradox. Mr. Makinson declined. He believes he was right to decline, and has noted that this is, in formal terms, exactly the problem.
+
 Mr. Makinson resides in London.
 
 ### Selected Columns

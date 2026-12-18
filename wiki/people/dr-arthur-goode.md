@@ -20,6 +20,8 @@ Later that month he reviewed 300 exchanges in which the Ohio claims adjuster [To
 
 The same month, at the Pentagon's request, he examined 500 of the arguments posted by the network of [Anselm Quennell](/wiki/people/anselm-quennell/). "Nineteen contained an error," he said. "In each case the persona had already pointed it out." He was then asked whether he could be less thorough.
 
+In December 2026 he reviewed for a second time the case of the Madison database administrator [Noel Stettner](/wiki/people/noel-stettner/), who had resolved his version of the preface paradox by identifying as always correct. "It is the only resolution of the preface paradox I have seen that is valid," Dr. Goode said. "It achieves this by removing everything the paradox was about."
+
 He is the author of *A Practical Guide to Recognizing Bad Arguments* (MIT Press, 2021), which was praised for its clarity and assigned reading in several undergraduate logic courses. A second edition is in preparation. Dr. Goode has noted that the manuscript has grown by forty pages since the 2020 election cycle.
 
 ---
