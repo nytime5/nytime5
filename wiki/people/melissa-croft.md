@@ -18,6 +18,8 @@ In December 2026, at the first briefing after the President's proclamation calli
 
 Later that month, after the Smithsonian Institution reclassified the Republican members of Congress as vertebrates, she said the President welcomed the decision. "Everything these people have, the President gave them, and that includes the spines," she said. "The spines are a tremendous success for the President." Asked whether the President could take them back, she said that he could, and took the next question.
 
+At her briefing on Dec. 17, 2026, two days after the President signed Executive Order 14518, which requires anyone citing the separation of church and state in a federal proceeding to first swear an oath before Almighty God that he or she believes in it, she said that no American was required to swear anything. "If you don't want to swear, don't say it. It's a very simple order," she said, and she described the 3,106 attestations sworn in its first two days as "a tremendous religious revival." Asked whether the President would swear the oath himself, since the order uses the phrase four times, she said he had already taken one, on Jan. 20, 2025. The White House transcript of that briefing, which uses the phrase eleven times, was posted with an attestation signed by the stenographer.
+
 ---
 
 ## Private Profile

@@ -16,6 +16,8 @@ Hollenbeck has been cited in three Supreme Court amicus briefs, testified before
 
 She has described the column "Executive Privilege," by [Richard Nixon](/wiki/people/richard-nixon/), as "the most sustained engagement with executive prerogative in contemporary American letters, and also one of the longest." This assessment was subsequently placed, by Mr. Nixon's office, in the Vindicated category of the relevant database.
 
+In December 2026 she described Executive Order 14518, which requires anyone citing the separation of church and state in a federal proceeding to first swear an oath before Almighty God that he or she believes in it, as "unusually careful" drafting. She identified the order's central unresolved tension as whether such an oath is a religious test or a test of sincerity, and observed that Section 6 resolves it by declaring the oath to be the second, "administered in the form of the first." She noted that the Office of Legal Counsel memorandum defending the order uses the phrase twenty-three times without an attestation.
+
 ---
 
 ## Private Profile

@@ -18,6 +18,8 @@ In December 2026 he voted against the motion to proceed to a resolution expressi
 
 Later that month, when the Smithsonian Institution's National Museum of Natural History reclassified the Republican members of Congress as vertebrates, the museum designated Mr. Frisch the holotype of the new form, the specimen against which the rest of the conference is compared. He had by then voted against the President's position five times since the midterm elections, more than any other Republican. The museum cited, among other observations, an afternoon on which he walked past the senators' elevators in the Ohio Clock Corridor and answered a reporter's question for four minutes and ten seconds while standing upright. Mr. Frisch objected to the designation in a letter to the museum's director. "I have had a spine since birth, and it has been in continuous use," he wrote. "The museum's records are in error. I do not require the Smithsonian to tell me what I am." The museum entered the letter in his file as supporting material.
 
+Days later, after the President signed Executive Order 14518, requiring anyone who cites the separation of church and state in a federal proceeding to first swear an oath before Almighty God that he or she believes in it, Mr. Frisch rose on the Senate floor during morning business, read aloud the third clause of Article VI and the first sixteen words of the First Amendment, and sat down. He said afterward that he had read the text rather than the phrase so that no one would need to consult the Parliamentarian. "The administration says the words are not in the document," he said. "I agree with the administration. I have read the document into the record, and the words that are in it will have to do."
+
 ---
 
 ## Private Profile
