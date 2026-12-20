@@ -14,6 +14,8 @@ She first came to wide public attention for her commentary on the disqualificati
 
 In November 2026 she described the exchange of professions between [Erling Haaland](/wiki/people/erling-haaland/) and [Magnus Carlsen](/wiki/people/magnus-carlsen/) as "the first controlled experiment in the history of sports law," and requested the official reports from both the chess game in [Stavanger](/wiki/places/stavanger/) and the Premier League match in [Manchester](/wiki/places/manchester/). Her observation that soccer has spent a century and a half deciding how much time to give back to a man who has just scored, while chess has spent nearly as long making certain no one is ever given any back, has been widely quoted in both sports.
 
+In December 2026 she requested the official report of the marathon at the International Idiomatic Games in Manchester, in which Slow and Steady Wins the Race finished last and appealed for the result to be revised in accordance with its name. She described the appeal as "the first controlled experiment" in whether a competitor's name is binding, and the [International Idiom Federation](/wiki/organizations/international-idiom-federation/)'s rejection of it as the answer: "If it were, Win Hands Down would not need to turn up for Sunday's flat race."
+
 She holds a doctorate in law from the University of Oslo and a master's degree in sports administration from the German Sport University Cologne. She served for four years on an FIS working group on equipment control, which she left in 2017 after its recommendations were "received, discussed and filed."
 
 ---

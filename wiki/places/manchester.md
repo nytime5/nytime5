@@ -15,6 +15,8 @@ It is home to two Premier League clubs, Manchester City and Manchester United, w
 
 In November 2026 the Etihad hosted the Premier League debut of [Magnus Carlsen](/wiki/people/magnus-carlsen/), registered with City as a free agent under an exchange of professions with [Erling Haaland](/wiki/people/erling-haaland/). Kickoff against Aston Villa was delayed eleven minutes while the club's kit manager cut Carlsen's jeans above the knee in the tunnel. In the 14th minute Carlsen offered the opposing captain a draw and left the field; he was cautioned and returned two minutes later. The match finished 0-0. The city's supporters, of both clubs, are still arguing about whether it counts.
 
+In December 2026 Manchester hosted the 18th International Idiomatic Games, the quadrennial competition of the [International Idiom Federation](/wiki/organizations/international-idiom-federation/), with 214 idioms in 19 sports. The heavyweight boxing final was held at Manchester Central, the athletics at the Manchester Regional Arena beside the Etihad, and the marathon through the city centre. At the 25-mile marker, where the course turns onto Deansgate, the race leader, Go the Extra Mile, left the route for a mile along the towpath of the Bridgewater Canal and lost by that margin. The city has taken the view that the canal, which opened in 1761, was the first to be run along in an idiomatic marathon, and that this was, to some degree, its idea.
+
 ---
 
 ## Public Institutions and Fixtures
@@ -22,7 +24,8 @@ In November 2026 the Etihad hosted the Premier League debut of [Magnus Carlsen](
 - **The Etihad Stadium** — Manchester City's ground; the tunnel; the medical scissors.
 - **Old Trafford** — Manchester United's ground, to the southwest, referred to at the Etihad only by direction.
 - **The University of Manchester** — the atom, the computer, and a long list of people who will tell you about both.
-- **The Bridgewater Canal** — opened in 1761; the beginning, Mancunians say, of everything.
+- **The Bridgewater Canal** — opened in 1761; the beginning, Mancunians say, of everything. Its towpath is now also the extra mile.
+- **Manchester Central** — the former railway terminus, now a convention centre; site of the 2026 idiomatic heavyweight final, in which Throw in the Towel threw in the towel.
 - **The rain** — about four days in ten; recorded, compared and defended.
 
 ---
