@@ -14,6 +14,8 @@ Ms. Halper-Cole, 39, holds a Bachelor of Arts in psychology from Wesleyan Univer
 
 She is the author of the center's flagship publication, the monthly *Tokenized Sentiment Index*, and the lead researcher on the white paper *Toward a Standardized Pricing Model for Ambient Sympathy* (2025). Her commentary appears regularly in *Bloomberg*, *Fortune*, *Token Quarterly*, and the trade publication *Sentiment Weekly*. She has testified once before a House Financial Services subcommittee, on the question of whether bereavement tokens should be classified as securities, an appearance that was widely covered for the testimony's calm refusal to take a position.
 
+In December 2026, four hours after [Sam Altman](/wiki/people/sam-altman/) proposed that damages against A.I. companies be paid in compute tokens, she released the center's *Remedial Compute Outlook*, the first sizing of a market for court judgments denominated in the defendant's product. "The interesting question is not whether plaintiffs want tokens," she told *The New York Time5*. "It is whether they will be permitted to want anything else."
+
 Ms. Halper-Cole lives in Mountain View. She is married, with two children, and has reportedly never sent a crypto greeting card herself, a fact she has acknowledged in two separate interviews and has described as "professionally appropriate distance."
 
 ---

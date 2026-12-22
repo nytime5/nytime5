@@ -16,6 +16,8 @@ He is the author of a self-published legal monograph, *The Inheritance of Ideas:
 
 Mr. Blatt is representing [Greta Einstein-Haas](/wiki/people/greta-einstein-haas/) in her lawsuit against approximately 40,000 physicists, which he has described as "the most important intellectual property case since the invention of intellectual property."
 
+In September 2026 the firm filed suit in federal court in New Jersey on behalf of some 31,000 authors and authors' estates against six artificial intelligence developers, including OpenAI, over the use of their books as training data. It is the first matter in which Mr. Blatt has represented living clients, whom he refers to as "future ancestors." When [Sam Altman](/wiki/people/sam-altman/) proposed in December 2026 that damages against A.I. companies be paid in compute tokens, Mr. Blatt objected that "if a man builds a house on your land, the court does not allow him to pay you in rooms of the house." Because the Class Action Fairness Act of 2005 calculates attorneys' fees in a coupon settlement on the coupons actually redeemed, and his fee is one-third, he has also written to the class, among them the novelist [Ruth Penhallow](/wiki/people/ruth-penhallow/), asking that, should the proposal be adopted, they use their tokens. "All of them," he said.
+
 He lives in Maplewood, New Jersey, with his wife, a school librarian, and their three cats.
 
 ---

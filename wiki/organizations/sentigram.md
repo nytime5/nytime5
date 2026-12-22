@@ -9,7 +9,7 @@ first-appearance: 2026-04-23
 
 ## Public Profile
 
-**Sentigram** is a San Francisco-based consumer technology company that operates the largest crypto greeting card platform in the United States, with an estimated 4.3 million tokens issued in the fourteen months ending March 2026. The company was founded in 2022 by [Brennan Schoenfeld](/wiki/people/brennan-schoenfeld/) and Anya Korhonen, both former product managers at Square, and has raised $87 million across three funding rounds led by Andreessen Horowitz, Sequoia Capital, and the Solana Foundation.
+**Sentigram** is a [San Francisco](/wiki/places/san-francisco/)-based consumer technology company that operates the largest crypto greeting card platform in the United States, with an estimated 4.3 million tokens issued in the fourteen months ending March 2026. The company was founded in 2022 by [Brennan Schoenfeld](/wiki/people/brennan-schoenfeld/) and Anya Korhonen, both former product managers at Square, and has raised $87 million across three funding rounds led by Andreessen Horowitz, Sequoia Capital, and the Solana Foundation.
 
 The company's core product is the on-demand minting of personalized digital tokens corresponding to life events. Its flagship product line, marketed internally as "the milestone slate," consists of five coins: the Birthday Coin, the Engagement Coin, the Wedding Coin, the Newborn Coin, and the Condolence Coin, the last of which was released in April 2026. Each token can be customized with a 280-character message and is delivered to the recipient's wallet within seconds of purchase. List prices range from $14.99 to $59.99.
 
