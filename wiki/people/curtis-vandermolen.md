@@ -14,6 +14,8 @@ Mr. Vandermolen was born in Grand Rapids in 1971 and graduated from Calvin Unive
 
 In June 2026 Mr. Vandermolen introduced H.R. 4127, the United Federation of Planets Designation Act, which would rename the United States of America the United Federation of Planets over a phased five-year period. He has described the measure as "not a renaming" but "a recognition," and has expressed confidence that its referral to four separate committees represents "a healthy level of institutional interest rather than a problem."
 
+Drawing on his seat on the Oversight Committee, Mr. Vandermolen serves as technical adviser to "Lawfare: Special Victims Unit," the [Rotunda+](/wiki/organizations/rotunda-plus/) procedural adapted from the Justice Department's Epstein files, and has said the series "gets the process exactly right." He has singled out the scene in which the subcommittee's two chief counsel agree to post the same page at the same minute so that neither party gets the first news cycle. "I have been in that room," he said in [December 2026](/2026-12-22/lawfare-special-victims-unit-solves-no-cases-wins-news-cycle/). Asked why the series' unit never brings a case to trial, he described the omission as "a healthy level of procedural interest rather than a problem." The series credits a second technical adviser, a Republican member of the same committee, whose office issues statements identical to his in every word but the party.
+
 He lives in Ann Arbor and in Washington, and is married with three children.
 
 ---
