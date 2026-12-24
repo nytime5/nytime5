@@ -16,6 +16,8 @@ He is the lead author of the institute's 2025 paper "Unassisted Reasoning Events
 
 The institute's 2026 survey of theoretical physicists, which Dr. Krause has described as a study of "the original population," found that 14 percent had rederived a textbook result in the past year for reasons they described as "not teaching," and that 3 percent had done so more than fifty times. Dr. Krause regards physicists working alone as the institute's control group, on the ground that "the surgeons came to this in 2024; the physicists have been doing it since 1687."
 
+The institute has also recorded 61 "voluntary equipment reversions" at American newspapers since 2023, of which 58 were budgetary. The count excludes [*The Port Townsend Platen*](/wiki/organizations/port-townsend-platen/), which has accepted only manually typewritten work since its founding and so had nothing to revert from.
+
 Dr. Krause testifies regularly before congressional subcommittees on workforce matters and is generally the last witness called, a scheduling decision he has described as "the committee's prerogative and, in its way, a finding."
 
 ---

@@ -22,6 +22,8 @@ The practice has a precedent in theoretical physics, where working alone at a de
 
 Outside [Bozeman, Montana](/wiki/places/bozeman-montana/), seven neighbors known locally as the armed artisanal survivalists apply the practice to staying alive. They cast their own bullets, tan their own hides and decline the ballistic calculator. One of them, [Lyle Stensrud](/wiki/people/lyle-stensrud/), reasoned for nine days in October 2026 on whether a superintelligence would prefer a practitioner of the opposite method, [vibe thinking](/wiki/phenomena/vibe-thinking/), and concluded that it would.
 
+The practice has a cousin in journalism. [*The Port Townsend Platen*](/wiki/organizations/port-townsend-platen/), a weekly in [Port Townsend, Washington](/wiki/places/port-townsend/), requires that every article be composed on a manual typewriter. It does not require that the article be composed by a person, and since September 2026 most have not been.
+
 ---
 
 ## Private Profile
