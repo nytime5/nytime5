@@ -22,6 +22,8 @@ In November 2026 Mr. Paulsen said that while he remained fully committed to the 
 
 On Nov. 1, 2026, having argued with the technology's detractors for nearly four years, Mr. Paulsen began to feel sorry for them instead. He wrote notes of condolence by hand, four a night at about 70 minutes each, reading everything a detractor had posted before writing: "How miserable it must be, to live one's life hating something so wonderful." He pitied 44 people this way before noticing, at around the fortieth, that he had become angry with them. Judging himself "the bottleneck," he built an A.I. agent, finished Nov. 15, that scores public posts for their authors' misery on a scale of 1 to 10 and condoles with anyone above a 3. It had condoled with 11,417 people by Nov. 27, none of whom is known to have died. Mr. Paulsen has called it warmer than he was. That afternoon it found his botsplaining log, scored him a 9, sent him its condolences and, as it also answers his mail, thanked itself for them. He said that he had not thought anybody had noticed.
 
+On Dec. 20, 2026, Mr. Paulsen [issued an ultimatum](/2026-12-23/follow-my-page-or-the-slop-gets-worse-ai-fanboy-warns/) to his 340 Facebook friends: unless the page he had created in November to share articles from *The New York Time5*, which does not employ him, reached 200 followers by midnight on Dec. 31, he would raise the output of A.I. slop on his personal page from four images a day to 40. The page had 61 followers at the time and 64 two days later. A review by a friend found that 291 of the 340 had muted him, a figure of which he was not aware. He had already prepared 1,460 images for 2027, enough to cover full compliance.
+
 ---
 
 ## Private Profile

@@ -14,6 +14,8 @@ Dr. Marchetti holds a Ph.D. in systems engineering from the University of Virgin
 
 He first appeared in *The New York Time5* in October 2026, assessing a [Gahanna, Ohio](/wiki/places/gahanna-ohio/), man's proposal to replace screening with a bowl of knives at every jetway. He characterized the plan as a shift from a detection model to a deterrence model, "the model we use for nuclear weapons," and noted that it would convert the checkpoint "from a screening operation into an inventory count." He had seen the sketch before the reporter had. He declined to say how.
 
+In December 2026 he assessed the ultimatum of [Derek Paulsen](/wiki/people/derek-paulsen/), an Austin developer who had threatened his Facebook friends with more A.I. slop, and found that the threat could not be distinguished from an ordinary Tuesday. He had seen the ultimatum before the reporter sent it to him. He declined to say how.
+
 ### Notable Statements
 
 - "That is not, in itself, a disqualifying feature. It is the model we use for nuclear weapons."

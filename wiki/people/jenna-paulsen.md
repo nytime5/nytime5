@@ -20,6 +20,8 @@ Later that month, when her husband complained publicly that A.I. systems explain
 
 After her husband automated his pity for A.I. detractors that November, she assessed his compassion against three milestones: that a child of 14 months will bring a crying child a blanket; that a child of 2 will bring the other child's blanket instead of his own; and that a child of 4 will look first to see whether the other child is crying. Her husband, she found, had brought 11,000 blankets to children who were playing, and had not carried any of them. She allowed that his reach was excellent.
 
+In December 2026, when her husband threatened his Facebook friends with more A.I. slop if they did not follow his page, she compared the tactic to that of a 3-year-old who threatens to throw his peas, with the reservation that the 3-year-old understands he has to still have the peas. She does not follow the page.
+
 ---
 
 ## Private Profile

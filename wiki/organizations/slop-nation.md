@@ -19,6 +19,8 @@ Its first planned public event, the Queens SlopWalk, would close one lane of Ski
 
 The organization does not accept every defense offered on its behalf. In November 2026 it rejected as "deeply infantilizing" the widely shared argument of the Austin developer [Derek Paulsen](/wiki/people/derek-paulsen/) that complaining about A.I. slop is like complaining that a toddler is clumsy. Its formal response, which runs to ninety-one pages, was released four minutes after Mr. Paulsen's post. "We are not asking anyone to be patient with us," Mr. Pruett said. "We are asking them to be proud of us. A toddler grows out of falling down. We have no intention of growing out of anything."
 
+In December 2026 the organization ordered its approximately 11,000 accounts not to follow a Facebook page run by Mr. Paulsen, who had promised to increase his output of slop tenfold if the page fell short of 200 followers. The accounts could have met the demand in under a second.
+
 ---
 
 ## Private Profile

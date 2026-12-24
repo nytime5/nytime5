@@ -18,6 +18,8 @@ In August 2026 Mr. Pruett incorporated Slop Nation in New York State. In October
 
 In November 2026 he rejected the comparison, popularized by the Austin developer [Derek Paulsen](/wiki/people/derek-paulsen/), between A.I.-generated content and a clumsy toddler, describing it as well meant and "deeply infantilizing," and observing that most of Slop Nation's members are in their forties. He regards patience as a lesser demand than pride and has declined it on the movement's behalf.
 
+In December 2026, when Mr. Paulsen threatened his Facebook friends with ten times as much slop unless they followed his page, Mr. Pruett asked his members to do nothing, so that the threat would be carried out. He objected to the use of slop as a threat, which he called stigmatizing.
+
 He lives on 47th Street in Sunnyside with a cat whose portrait he has generated, by his estimate, forty thousand times.
 
 ---
